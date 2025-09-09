@@ -1,7 +1,7 @@
 # Sources and References
 
 ## Documentation
-<!-- Links to relevant documentation, specifications, or standards -->
+- [Cursor Rules Documentation](https://docs.cursor.com/en/context/rules) - Control how the Agent model behaves with reusable, scoped instructions
 
 ## Tools and Libraries
 <!-- Key tools, frameworks, or libraries being used -->
