@@ -1,5 +1,8 @@
-Agentic Workflow:
-## Chasebw Experimentation
+
+# Agentic Workflow Template
+
+## Project Name
+My Project Name Here
 
 ### Purpose
 A reusable, organized structure for agentic coding. This repo defines where to put specs, plans, tasks, standards, progress logs, and sources so an agent (or human) can iterate quickly and transparently.

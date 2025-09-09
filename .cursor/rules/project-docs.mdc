@@ -1,0 +1,36 @@
+---
+description: Project documentation standards and templates
+globs: ["docs/project/*.md", "README.md"]
+alwaysApply: false
+---
+
+# Project Documentation Standards
+
+## File Purposes
+- `README.md`: Brief overview, structure, quickstart
+- `docs/project/spec.md`: Problem, goals, requirements, constraints, acceptance criteria
+- `docs/project/plan.md`: Goal, deliverables, milestones, sequence, risks, success criteria
+- `docs/project/tasks.md`: Minimal, actionable tasks (≤14 words, verb-led)
+- `docs/project/progress.md`: Chronological log of iterations and key decisions
+- `docs/project/structure.md`: Project structure and organization reference
+- `docs/resources/sources`: notable source material or documentation on related topics stored here for reference
+
+## Task Hygiene (for tasks.md)
+- Keep items small and specific. Prefer 1 file or tightly scoped change
+- Use imperative phrasing: "Add X", "Refactor Y", "Fix Z"
+- Only include tasks that are ready or nearly ready
+- Always add follow-up tasks for remaining work discovered during implementation
+
+## Progress Entries (for progress.md)
+Include:
+- Timestamp
+- Task reference(s)
+- Summary of intent
+- Key edits (files/functions)
+- Validation notes (tests/checks)
+- Outcome and next steps
+
+## Documentation Contracts
+- Keep `spec.md`, `plan.md`, and `tasks.md`, `structure.md` and `README.md` synchronized with reality
+- Update `progress.md` with each iteration
+- Reference spec/plan/tasks in progress entries when relevant

@@ -1,0 +1,38 @@
+---
+description: Core agentic workflow standards and behavior
+alwaysApply: true
+---
+
+# Agentic Workflow Standards
+
+## Building Mindset
+- Create minimal, concise examples that we iterate on slowly
+- Think Simple!
+- Make UI pages highly modern and stylish, Apple like or quality design, unique and attention grabbing, consistent
+- Optimize for small, verifiable steps with fast feedback
+- Keep documentation living and minimal
+- Verify at checkpoints with user to verify flow
+- Centralize commands in `Makefile` for running, testing, building
+
+## Core Principles
+- Clarity over cleverness. Favor explicit names and readable code
+- Small iterations. Each step should be testable, reviewable, and reversible
+- Source of truth. Keep `spec.md`, `plan.md`, and `tasks.md` synchronized with reality
+- Traceability. Log each iteration in `progress.md` with references to spec/plan/tasks
+- Ensure `README.md` is up to date and `Makefile` has standard commands.
+- Non-blocking defaults. If unclear, state assumptions, proceed conservatively, and note risks
+
+## Standard Workflow
+1) **Intake**: Read `spec.md` and `plan.md` for context, select next item from `tasks.md`
+2) **Prepare**: Restate task, list acceptance criteria, identify affected files
+3) **Execute**: Make smallest possible change to satisfy acceptance first
+4) **Validate**: Run checks/tests, ensure no linter/type errors
+5) **Document**: Update `progress.md` and `tasks.md` with outcomes, `README.md` with repo info `plan.md` for overall project `spec.md` for high level objectives
+6) **Elaborate**: Consider next steps and relay next step and potential enhancements to consider
+
+## Quality Gates
+- No introduced linter/type errors
+- Changes are minimal and scoped
+- Documentation updated for each iteration
+- Acceptance criteria demonstrably met
+- if complicated or not easily verifiable ask user to verify

@@ -1,0 +1,30 @@
+---
+description: Task management and workflow automation
+globs: ["docs/project/tasks.md", "docs/project/progress.md"]
+alwaysApply: false
+---
+
+# Task Management Standards
+
+## Task Creation
+- Break work into small, verifiable steps
+- Each task should be testable, reviewable, and reversible
+- Use imperative phrasing: "Add X", "Refactor Y", "Fix Z"
+- Keep tasks ≤15 words and verb-led
+- Only include tasks that are ready or nearly ready
+
+## Task Execution
+- Always confirm the next task and intended change before editing
+- After edits: validate and log in `progress.md`
+- Maintain clarity and traceability: reference spec/plan/tasks in progress entries
+- Add follow-up tasks for remaining work discovered during implementation
+
+## Progress Logging
+- Include timestamp, task reference, summary, key edits, validation notes, outcome, next steps
+- Update `tasks.md` (mark done, add next steps if necessary)
+- Keep progress entries chronological and linked to tasks
+
+## Workflow Integration
+- Read `spec.md` and `plan.md` for context before starting
+- Select top-most, atomic, and ready task from `tasks.md`
+- Adjust tasks if user asks for specific task or subtask
